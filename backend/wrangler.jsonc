@@ -1,0 +1,39 @@
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "backend",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-03-27",
+  "compatibility_flags": [
+    "nodejs_compat"
+  ],
+  "vars": {
+    "PRISMA_ACCELERATE_URL": "prisma+postgres://accelerate.prisma-data.net/?api_key=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJqd3RfaWQiOjEsInNlY3VyZV9rZXkiOiJza19jT0VRRWZNVmJaUWtXY1h6eXoxZksiLCJhcGlfa2V5IjoiMDFLTVBNOEtOMDFEWVRFOEE1TlBYUVBOUEsiLCJ0ZW5hbnRfaWQiOiIzYTUwMzBmZDBmNzNjZTgwN2Q1NmJlZGQ4Y2I5NTk2NDEwMGZjNjU1YmZhMzY0YTBmY2M5NjI1MzRiMDU3Y2M4IiwiaW50ZXJuYWxfc2VjcmV0IjoiMTc5ZTAzMzYtZTM5Yy00NTM0LThkZjMtNzMwODAwMjMzNWNhIn0.1wZY8nPHqSItGu6uFHPilL5bJV-GiyESXMI3HtCtzP0",
+    "JWT_SECRET": "mythreya reddy"
+  },
+  // "kv_namespaces": [
+  //   {
+  //     "binding": "MY_KV_NAMESPACE",
+  //     "id": "xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+  //   }
+  // ],
+  // "r2_buckets": [
+  //   {
+  //     "binding": "MY_BUCKET",
+  //     "bucket_name": "my-bucket"
+  //   }
+  // ],
+  // "d1_databases": [
+  //   {
+  //     "binding": "MY_DB",
+  //     "database_name": "my-database",
+  //     "database_id": ""
+  //   }
+  // ],
+  // "ai": {
+  //   "binding": "AI"
+  // },
+  // "observability": {
+  //   "enabled": true,
+  //   "head_sampling_rate": 1
+  // }
+}

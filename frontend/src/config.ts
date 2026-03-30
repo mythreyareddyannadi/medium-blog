@@ -1,0 +1,1 @@
+export const BACKEND_URL = "https://backend.mythreyareddy05.workers.dev";
